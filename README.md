@@ -1,54 +1,139 @@
-# React + TypeScript + Vite
+# 🏗️ Bequbo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio web institucional desarrollado para la presentación de proyectos inmobiliarios, enfocado en diseño moderno, performance y escalabilidad.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Web productiva
 
-## Expanding the ESLint configuration
+👉 https://www.bequbo.com.ar
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+## 🚀 Tecnologías utilizadas
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- React Router DOM
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
-```
+## 📦 Estructura del proyecto
+
+public/                     # Recursos visuales, imagenes, videos, fuentes, etc.
+
+src/
+├── components/             # Componentes reutilizables (Navbar, Footer, SEO, etc.)
+├── pages/                  # Vistas principales (Home, Proyectos, Contacto, etc.)
+├── resources/              # Datos estáticos (listaobras.json)
+├── App.tsx                 # Configuración principal de la aplicación
+├── main.tsx                # Entry point de React
+├── index.css               # Estilos globales (Tailwind)
+└── vite-env.d.ts           # Tipado de entorno
+
+
+## 🧩 Funcionalidades principales
+
+- Landing institucional moderna  
+- Sección de proyectos (Obras)  
+- Galería de imágenes con modal  
+- Navegación SPA con animaciones  
+- SEO dinámico por ruta  
+- Formulario de contacto con integración backend  
+- Diseño responsive optimizado para mobile y desktop  
+
+---
+
+## 📁 Fuente de datos
+
+Los proyectos se gestionan desde el archivo:
+
+/src/resources/listaobras.json
+
+Esto permite:
+
+- Escalabilidad sin modificar código  
+- Edición rápida de contenido  
+- Separación clara entre lógica y datos  
+
+---
+
+## ⚙️ Instalación y ejecución
+
+# Clonar repositorio
+git clone https://github.com/bequbodesarrolladora/Bequbo.git
+
+# Ingresar al proyecto
+cd Bequbo
+
+# Instalar dependencias
+npm install
+
+# Ejecutar en desarrollo
+npm run dev
+
+---
+
+## 🏗️ Build de producción
+
+npm run build
+
+---
+
+## 🚀 Deploy
+
+El proyecto está preparado para ser desplegado en:
+
+- Vercel
+
+---
+
+## 🌍 Variables de entorno
+
+Para funcionalidades como el formulario de contacto, configurar un archivo:
+
+.env
+
+Ejemplo:
+
+SMTP_HOST=
+SMTP_PORT=
+SMTP_USER=
+SMTP_PASS=
+CONTACT_EMAIL=
+
+---
+
+## 🔀 Estrategia de ramas
+
+- main → Producción (deploy en Vercel)
+- develop → Entorno de desarrollo
+  
+---
+
+## 📈 SEO
+
+El proyecto incluye:
+
+- Componente SEO dinámico  
+- Meta tags por página  
+- Sitemap  
+- Optimización para indexación en buscadores  
+
+---
+
+## 👨‍💻 Autor
+
+Proyecto desarrollado por:
+
+Ezequiel Barba para Bequbo Desarrolladora
+
+---
+
+## 📄 Licencia
+
+Uso privado / comercial.  
+No redistribuir sin autorización.
